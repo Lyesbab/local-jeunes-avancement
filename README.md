@@ -1,6 +1,12 @@
+# Local Jeunes
+
+> 🚧 **Project in Development / Projet en développement**
+
+**English version first — Version française plus bas.**
+
 ---
 
-# 🇬🇧 Local Jeunes — English
+# 🇬🇧 English
 
 ## 📌 Project Overview
 
@@ -14,7 +20,7 @@ This repository is used to present the progress of the Local Jeunes project. The
 
 ---
 
-# 📊 Project Progress
+## 📊 Project Progress
 
 Local Jeunes consists of three main components:
 
@@ -135,7 +141,7 @@ A separate administration application is used to manage the platform and control
 
 ---
 
-# 🔐 Security and Data Management
+## 🔐 Security and Data Management
 
 Security and the protection of user information are important parts of the Local Jeunes development process.
 
@@ -161,7 +167,7 @@ Security and the protection of user information are important parts of the Local
 
 ---
 
-# 💳 Orders and Payments
+## 💳 Orders and Payments
 
 The order and payment system represents an important part of the next stages of development.
 
@@ -181,7 +187,7 @@ The order and payment system represents an important part of the next stages of 
 
 ---
 
-# 🌐 Languages
+## 🌐 Languages
 
 Local Jeunes is designed as a bilingual platform.
 
@@ -192,7 +198,7 @@ Local Jeunes is designed as a bilingual platform.
 
 ---
 
-# ⚙️ Technologies Used
+## ⚙️ Technologies Used
 
 Local Jeunes is mainly developed using:
 
@@ -207,27 +213,23 @@ Local Jeunes is mainly developed using:
 
 ---
 
-# 📸 Project Preview
+## 📸 Project Preview
 
-## 👤 Customer Application
+### 👤 Customer Application
+
+*Screenshots to be added*
+
+### 🏪 Seller Application
+
+*Screenshots to be added*
+
+### 🛡️ Administration Application
 
 *Screenshots to be added*
 
 ---
 
-## 🏪 Seller Application
-
-*Screenshots to be added*
-
----
-
-## 🛡️ Administration Application
-
-*Screenshots to be added*
-
----
-
-# 🔜 Next Steps
+## 🔜 Next Steps
 
 The next stages of development mainly include:
 
@@ -247,7 +249,7 @@ The next stages of development mainly include:
 
 ---
 
-# 🎯 Project Objective
+## 🎯 Project Objective
 
 The objective of Local Jeunes is to provide a simple platform that allows young entrepreneurs to showcase and sell their products locally.
 
@@ -257,7 +259,7 @@ The project is starting in **Moncton, New Brunswick**, with the possibility of g
 
 ---
 
-# 📁 About This Repository
+## 📁 About This Repository
 
 This GitHub repository is used exclusively to **present the progress of the Local Jeunes project**.
 
@@ -265,7 +267,9 @@ The applications are developed in a private GitHub repository. Therefore, the so
 
 This page will be updated as the development of Local Jeunes progresses.
 
-# Local Jeunes — Français
+---
+
+# 🇫🇷 Français
 
 ## 📌 Présentation du projet
 
@@ -275,11 +279,11 @@ Le projet est actuellement développé pour **Moncton, Nouveau-Brunswick**, avec
 
 > 🚧 **État actuel : Projet en développement**
 
-Ce dépôt permet de présenter l'avancement de Local Jeunes. Le code source principal des applications est conservé dans un dépôt GitHub privé.
+Ce dépôt permet de présenter l'avancement du projet Local Jeunes. Le code source principal des applications est conservé dans un dépôt GitHub privé.
 
 ---
 
-# 📊 Avancement du projet
+## 📊 Avancement du projet
 
 Local Jeunes est composé de trois parties principales :
 
@@ -400,7 +404,7 @@ Une application distincte permet d'administrer la plateforme et de contrôler le
 
 ---
 
-# 🔐 Sécurité et gestion des données
+## 🔐 Sécurité et gestion des données
 
 La sécurité et la protection des renseignements des utilisateurs font partie du développement de Local Jeunes.
 
@@ -426,7 +430,7 @@ La sécurité et la protection des renseignements des utilisateurs font partie d
 
 ---
 
-# 💳 Commandes et paiements
+## 💳 Commandes et paiements
 
 Le système de commandes et de paiements constitue une partie importante des prochaines étapes du développement.
 
@@ -446,7 +450,7 @@ Le système de commandes et de paiements constitue une partie importante des pro
 
 ---
 
-# 🌐 Langues
+## 🌐 Langues
 
 Local Jeunes est conçu comme une plateforme bilingue.
 
@@ -457,7 +461,7 @@ Local Jeunes est conçu comme une plateforme bilingue.
 
 ---
 
-# ⚙️ Technologies utilisées
+## ⚙️ Technologies utilisées
 
 Le développement de Local Jeunes utilise principalement :
 
@@ -472,27 +476,23 @@ Le développement de Local Jeunes utilise principalement :
 
 ---
 
-# 📸 Aperçu du projet
+## 📸 Aperçu du projet
 
-## 👤 Application Client
+### 👤 Application Client
+
+*Captures d'écran à ajouter*
+
+### 🏪 Application Vendeur
+
+*Captures d'écran à ajouter*
+
+### 🛡️ Application Administration
 
 *Captures d'écran à ajouter*
 
 ---
 
-## 🏪 Application Vendeur
-
-*Captures d'écran à ajouter*
-
----
-
-## 🛡️ Application Administration
-
-*Captures d'écran à ajouter*
-
----
-
-# 🔜 Prochaines étapes
+## 🔜 Prochaines étapes
 
 Les prochaines étapes du développement comprennent principalement :
 
@@ -512,7 +512,7 @@ Les prochaines étapes du développement comprennent principalement :
 
 ---
 
-# 🎯 Objectif du projet
+## 🎯 Objectif du projet
 
 L'objectif de Local Jeunes est de proposer une plateforme simple permettant aux jeunes entrepreneurs de présenter et vendre leurs produits localement.
 
@@ -522,7 +522,7 @@ Le projet commence à **Moncton, Nouveau-Brunswick**, avec la possibilité d'ét
 
 ---
 
-# 📁 À propos de ce dépôt
+## 📁 À propos de ce dépôt
 
 Ce dépôt GitHub est utilisé uniquement pour **présenter l'avancement du projet Local Jeunes**.
 
