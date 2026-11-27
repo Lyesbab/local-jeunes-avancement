@@ -1,4 +1,271 @@
-# Local Jeunes
+---
+
+# 🇬🇧 Local Jeunes — English
+
+## 📌 Project Overview
+
+**Local Jeunes** is an e-commerce platform designed to support young entrepreneurs and students by allowing them to create their own stores and sell their products locally.
+
+The project is currently being developed for **Moncton, New Brunswick**, with the goal of helping customers discover local businesses and connecting young sellers with customers in their community.
+
+> 🚧 **Current Status: Project in Development**
+
+This repository is used to present the progress of the Local Jeunes project. The main source code for the applications is maintained in a private GitHub repository.
+
+---
+
+# 📊 Project Progress
+
+Local Jeunes consists of three main components:
+
+- 👤 Customer Application
+- 🏪 Seller Application
+- 🛡️ Administration Application
+
+Some features are already functional, while others are still being developed, integrated, or tested.
+
+---
+
+## 👤 Customer Application
+
+The Customer Application allows users to discover stores, browse products, and make purchases through Local Jeunes.
+
+### ✅ Completed
+
+- User account creation
+- Login and authentication with Firebase
+- Customer profile information management
+- Adding and managing customer addresses
+- Saving a delivery address
+- Browsing approved stores
+- Browsing available products
+- Viewing store information
+- Viewing product details
+- Searching for stores and products
+- Navigation between different sections of the application
+- Adding products to the shopping cart
+- Shopping cart management
+- Selecting available product options
+- Interface available in French and English
+
+### 🚧 In Development / To Be Finalized
+
+- Finalizing the complete ordering process
+- Using customer addresses for delivery
+- Managing and selecting multiple addresses
+- Online payment
+- Order history
+- Order status tracking
+- Finalizing customer profile management
+- Improving search and filtering
+- Testing different user scenarios
+- Improving the user interface and overall user experience
+
+---
+
+## 🏪 Seller Application
+
+The Seller Application allows young entrepreneurs to create a store and offer their products through Local Jeunes.
+
+A verification process is also planned to ensure that sellers provide the required information and documents before they are authorized to sell on the platform.
+
+### ✅ Completed
+
+- Seller account creation
+- Login and authentication
+- Store creation
+- Saving store information
+- Editing store information
+- Adding personal and business information
+- Product creation
+- Product editing and management
+- Management of product information
+- Submitting a store for approval
+- Store status management
+- Displaying approval status
+- Data communication with Firebase / Cloud Firestore
+- Interface available in French and English
+
+### 🚧 In Development / To Be Finalized
+
+- Submission of documents required to be eligible to sell on the platform
+- Verification of seller information
+- Verification of submitted documents
+- Seller approval process
+- Management of rejected documents or documents requiring modification
+- Notifications regarding seller approval status
+- Finalizing seller eligibility requirements
+- Management of received orders
+- Updating order status
+- Sales history
+- Seller revenue management
+- Seller payouts
+- Improving store and product image management
+- Improving the seller interface
+- Testing and validating different seller scenarios
+
+---
+
+## 🛡️ Administration Application
+
+A separate administration application is used to manage the platform and control which stores and products become accessible to customers.
+
+### ✅ Completed
+
+- Administration interface
+- Viewing submitted stores
+- Approving or rejecting stores
+- Viewing products
+- Managing the approval process
+- Controlling published information
+- Separation between private data and data intended for the public catalog
+- Integration with Cloud Firestore
+
+### 🚧 In Development / To Be Finalized
+
+- Verification of seller information and documents
+- Improving seller management tools
+- Improving product management
+- Complete user management
+- Order management and tracking
+- Improving the approval process
+- Adding additional administration features
+- Improving the administration interface
+- Testing different access levels
+
+---
+
+# 🔐 Security and Data Management
+
+Security and the protection of user information are important parts of the Local Jeunes development process.
+
+### ✅ Completed
+
+- Firebase Authentication
+- Data storage with Cloud Firestore
+- Implementation of Firestore security rules
+- Data access control
+- Separation of data according to user roles
+- Restriction of certain operations based on permissions
+- Separation between private information and information that can be displayed publicly
+- Use of backend functions for certain operations
+
+### 🚧 In Development / To Be Finalized
+
+- Continuous review and improvement of security rules
+- Additional permission testing
+- Validation of different access levels
+- Protection of documents submitted by sellers
+- Improving backend function security
+- Security testing before production deployment
+
+---
+
+# 💳 Orders and Payments
+
+The order and payment system represents an important part of the next stages of development.
+
+### 🚧 In Development / To Be Finalized
+
+- Complete order creation process
+- Order confirmation
+- Sending orders to sellers
+- Order status tracking
+- Order history
+- Online payment
+- Transaction security
+- Seller payout management
+- Cancellation management
+- Refund management
+- Testing the complete purchasing process
+
+---
+
+# 🌐 Languages
+
+Local Jeunes is designed as a bilingual platform.
+
+### ✅ Available
+
+- 🇫🇷 French
+- 🇬🇧 English
+
+---
+
+# ⚙️ Technologies Used
+
+Local Jeunes is mainly developed using:
+
+- **Flutter**
+- **Dart**
+- **Firebase**
+- **Firebase Authentication**
+- **Cloud Firestore**
+- **Firebase / Cloud Functions**
+- **Git**
+- **GitHub**
+
+---
+
+# 📸 Project Preview
+
+## 👤 Customer Application
+
+*Screenshots to be added*
+
+---
+
+## 🏪 Seller Application
+
+*Screenshots to be added*
+
+---
+
+## 🛡️ Administration Application
+
+*Screenshots to be added*
+
+---
+
+# 🔜 Next Steps
+
+The next stages of development mainly include:
+
+1. Finalize the seller verification and eligibility process
+2. Finalize address and delivery management
+3. Finalize the ordering system
+4. Integrate the online payment system
+5. Further develop seller-side order management
+6. Improve administration features
+7. Test the platform with different types of users
+8. Strengthen security and permission testing
+9. Fix issues identified during testing
+10. Improve the overall user experience
+11. Prepare the first complete version of the platform
+12. Test Local Jeunes in Moncton
+13. Gradually consider expanding the platform to other regions
+
+---
+
+# 🎯 Project Objective
+
+The objective of Local Jeunes is to provide a simple platform that allows young entrepreneurs to showcase and sell their products locally.
+
+The platform also aims to make it easier for customers to discover these businesses and encourage purchases from young entrepreneurs within their community.
+
+The project is starting in **Moncton, New Brunswick**, with the possibility of gradually expanding the service to other cities and regions.
+
+---
+
+# 📁 About This Repository
+
+This GitHub repository is used exclusively to **present the progress of the Local Jeunes project**.
+
+The applications are developed in a private GitHub repository. Therefore, the source code, internal configurations, and sensitive project information are not published in this repository.
+
+This page will be updated as the development of Local Jeunes progresses.
+
+# Local Jeunes — Français
 
 ## 📌 Présentation du projet
 
