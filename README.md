@@ -217,17 +217,52 @@ Local Jeunes is mainly developed using:
 
 ### 👤 Customer Application
 
-*Screenshots to be added*
+#### Home & Store Discovery
+![Customer Home](images/client/client-home.png)
+
+#### Account Creation
+![Customer Account Creation](images/client/client-create-account.png)
+
+#### Store Details
+![Store Details](images/client/client-shop-details.png)
+
+#### Product Details
+![Product Details](images/client/client-product-details.png)
+
+#### Product Options
+![Product Options](images/client/client-product-options.png)
+
+#### Shopping Cart
+![Shopping Cart](images/client/client-cart.png)
+
+---
 
 ### 🏪 Seller Application
 
-*Screenshots to be added*
+#### Seller Sign In
+![Seller Sign In](images/seller/seller-login.png)
+
+#### Store Profile
+![Seller Store Profile](images/seller/seller-shop-profile.png)
+
+#### Seller Verification
+![Seller Verification](images/seller/seller-verification.png)
+
+#### Product Management
+![Seller Product Management](images/seller/seller-products.png)
+
+---
 
 ### 🛡️ Administration Application
 
-*Screenshots to be added*
+#### Administrator Sign In
+![Administrator Sign In](images/admin/admin-login.png)
 
----
+#### Administration Dashboard
+![Administration Dashboard](images/admin/admin-dashboard.png)
+
+#### Store Approval
+![Store Approval](images/admin/admin-shop-approval.png)
 
 ## 🔜 Next Steps
 
@@ -480,17 +515,52 @@ Le développement de Local Jeunes utilise principalement :
 
 ### 👤 Application Client
 
-*Captures d'écran à ajouter*
+#### Accueil et découverte des boutiques
+![Accueil de l'application Client](images/client/client-home.png)
+
+#### Création d'un compte
+![Création d'un compte Client](images/client/client-create-account.png)
+
+#### Détails d'une boutique
+![Détails d'une boutique](images/client/client-shop-details.png)
+
+#### Détails d'un produit
+![Détails d'un produit](images/client/client-product-details.png)
+
+#### Options du produit
+![Options du produit](images/client/client-product-options.png)
+
+#### Panier
+![Panier du Client](images/client/client-cart.png)
+
+---
 
 ### 🏪 Application Vendeur
 
-*Captures d'écran à ajouter*
+#### Connexion Vendeur
+![Connexion Vendeur](images/seller/seller-login.png)
+
+#### Profil de la boutique
+![Profil de la boutique](images/seller/seller-shop-profile.png)
+
+#### Vérification du Vendeur
+![Vérification du Vendeur](images/seller/seller-verification.png)
+
+#### Gestion des produits
+![Gestion des produits](images/seller/seller-products.png)
+
+---
 
 ### 🛡️ Application Administration
 
-*Captures d'écran à ajouter*
+#### Connexion Administrateur
+![Connexion Administrateur](images/admin/admin-login.png)
 
----
+#### Tableau de bord Administrateur
+![Tableau de bord Administrateur](images/admin/admin-dashboard.png)
+
+#### Approbation d'une boutique
+![Approbation d'une boutique](images/admin/admin-shop-approval.png)
 
 ## 🔜 Prochaines étapes
 
